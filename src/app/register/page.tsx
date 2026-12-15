@@ -81,7 +81,7 @@ export default function RegisterPage() {
             </div>
           </Link>
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Crear cuenta</h1>
-          <p className="text-gray-600 dark:text-gray-400 mt-2">Únete a Daryl Celulares</p>
+          <p className="text-gray-600 dark:text-gray-400 mt-2">Únete a DARYL CELULARES</p>
         </div>
 
         <Card variant="glass" padding="lg">

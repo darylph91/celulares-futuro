@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Facebook, Instagram, Twitter, Youtube, Mail, Phone, MapPin, Truck, Shield, RotateCcw, Headphones } from 'lucide-react';
 
 const footerLinks = {
@@ -65,11 +66,15 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 mb-12">
           <div className="col-span-2 lg:col-span-2">
-            <Link href="/" className="flex items-center gap-2 mb-4" aria-label="Daryl Celulares - Inicio">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 flex items-center justify-center">
-                <span className="text-white font-bold text-xl">DC</span>
-              </div>
-              <span className="font-bold text-xl text-gray-900 dark:text-white">Daryl Celulares</span>
+            <Link href="/" className="flex items-center gap-2 mb-4" aria-label="DARYL CELULARES - Inicio">
+              <Image
+                src="/logo.svg"
+                alt="DARYL CELULARES"
+                width={200}
+                height={60}
+                className="h-auto"
+                priority
+              />
             </Link>
             <p className="text-gray-600 dark:text-gray-400 mb-6 max-w-xs">
               Tu tienda de tecnología de confianza. Celulares, accesorios y servicios con la mejor atención y garantía oficial.
@@ -159,14 +164,14 @@ export function Footer() {
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-8 border-t border-gray-200/50 dark:border-gray-700/50">
           <p className="text-gray-500 dark:text-gray-400 text-sm">
-            © {year} Daryl Celulares. Todos los derechos reservados.
+            © {year} DARYL CELULARES. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-6 text-sm text-gray-500 dark:text-gray-400">
             <span className="flex items-center gap-1">
               <MapPin className="w-3.5 h-3.5" /> Av. Providencia 1234, Santiago
             </span>
             <span className="flex items-center gap-1">
-              <Phone className="w-3.5 h-3.5" /> +56 2 2345 6789
+              <Phone className="w-3.5 h-3.5" /> +5353019968
             </span>
             <span className="flex items-center gap-1">
               <Mail className="w-3.5 h-3.5" /> contacto@celularesfuturo.cl

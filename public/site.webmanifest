@@ -1,0 +1,21 @@
+{
+  "name": "DARYL CELULARES",
+  "short_name": "DARYL",
+  "description": "Celulares, accesorios y servicios tecnológicos con garantía oficial",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0066FF",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "technology"],
+  "lang": "es-CL",
+  "dir": "ltr"
+}

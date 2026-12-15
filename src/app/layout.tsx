@@ -15,9 +15,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const SITE_NAME = "Daryl Celulares";
+const SITE_NAME = "DARYL CELULARES";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://daryl-celulares.vercel.app"),
   title: {
     default: `${SITE_NAME} - Tu tienda de tecnología`,
     template: `%s | ${SITE_NAME}`,
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "es_CL",
-    url: "https://celularesfuturo.cl",
+    url: "https://daryl-celulares.vercel.app",
     siteName: SITE_NAME,
     title: `${SITE_NAME} - Tu tienda de tecnología`,
     description: "Celulares, accesorios y servicios tecnológicos con garantía oficial.",
@@ -53,6 +54,12 @@ export const metadata: Metadata = {
   verification: {
     google: "google-site-verification-code",
   },
+  icons: {
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
+  },
+  manifest: "/site.webmanifest",
 };
 
 export const viewport: Viewport = {

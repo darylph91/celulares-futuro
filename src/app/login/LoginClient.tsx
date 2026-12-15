@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Eye, EyeOff, Mail, Lock, User, AlertCircle } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
@@ -45,13 +46,18 @@ export function LoginClient() {
     <div className="min-h-screen bg-gray-50 dark:bg-gray-950 flex items-center justify-center py-16 px-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <Link href="/" className="inline-flex items-center gap-2 mb-6">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 flex items-center justify-center">
-              <span className="text-white font-bold text-2xl">DC</span>
-            </div>
+          <Link href="/" className="inline-flex items-center gap-2 mb-6" aria-label="DARYL CELULARES - Inicio">
+            <Image
+              src="/logo.svg"
+              alt="DARYL CELULARES"
+              width={120}
+              height={36}
+              className="h-auto mx-auto"
+              priority
+            />
           </Link>
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Iniciar sesión</h1>
-          <p className="text-gray-600 dark:text-gray-400 mt-2">Accede a tu cuenta para continuar</p>
+          <p className="text-gray-600 dark:text-gray-400 mt-2">Accede a tu cuenta DARYL CELULARES</p>
         </div>
 
         <Card variant="glass" padding="lg">

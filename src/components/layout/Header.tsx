@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { useCart } from '@/context/CartContext';
 import { useAuth } from '@/context/AuthContext';
 import { useTheme } from '@/context/ThemeContext';
+import Image from 'next/image';
 
 const navigation = [
   { name: 'Inicio', href: '/' },
@@ -58,13 +59,15 @@ export function Header() {
       <nav className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" aria-label="Navegación principal">
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center gap-8">
-            <Link href="/" className="flex items-center gap-2" aria-label="Daryl Celulares - Inicio">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-600 flex items-center justify-center">
-                <span className="text-white font-bold text-lg">DC</span>
-              </div>
-              <span className="font-bold text-xl text-gray-900 dark:text-white hidden sm:block">
-                Daryl Celulares
-              </span>
+            <Link href="/" className="flex items-center gap-3" aria-label="DARYL CELULARES - Inicio">
+              <Image
+                src="/logo.svg"
+                alt="DARYL CELULARES"
+                width={160}
+                height={48}
+                className="h-auto"
+                priority
+              />
             </Link>
 
             <div className="hidden md:flex items-center gap-1">

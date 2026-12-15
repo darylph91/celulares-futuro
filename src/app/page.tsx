@@ -1,4 +1,5 @@
 import { Hero } from '@/components/home/Hero';
+import { AnimatedBanner } from '@/components/home/AnimatedBanner';
 import { ProductCarousel } from '@/components/products/ProductGrid';
 import { productStore } from '@/lib/store';
 import type { Metadata } from 'next';
@@ -17,6 +18,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <AnimatedBanner />
       <ProductCarousel
         products={celulares}
         title="Celulares Destacados"
